@@ -17,12 +17,10 @@ jobs:
 
       - name: Подготовка Godot и шаблонов
         run: |
-          T=$(find / -maxdepth 7 -type d -name "${GODOT_VERSION}*" -path "*export_templates*" 2>/dev/null | head -1)
-          echo "Шаблоны найдены здесь: $T"
           mkdir -p ~/.local/share/godot/export_templates
-          rm -rf ~/.local/share/godot/export_templates/${GODOT_VERSION}.stable
-          cp -r "$T" ~/.local/share/godot/export_templates/${GODOT_VERSION}.stable
-          ls ~/.local/share/godot/export_templates/${GODOT_VERSION}.stable | head -20
+          rm -rf ~/.local/share/godot/export_templates/4.3.stable
+          cp -r /root/.local/share/godot/export_templates/4.3.stable ~/.local/share/godot/export_templates/4.3.stable
+          ls ~/.local/share/godot/export_templates/4.3.stable | head -20
 
       - name: Тестовый ключ для отладочной сборки
         run: |
