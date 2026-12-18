@@ -1,0 +1,68 @@
+{
+ "level": 9,
+ "tile_set": "vegetables",
+ "moves": 21,
+ "obstacles": [
+  {
+   "x": 3,
+   "y": 3,
+   "type": "weed",
+   "hp": 2
+  },
+  {
+   "x": 4,
+   "y": 4,
+   "type": "weed",
+   "hp": 2
+  },
+  {
+   "x": 1,
+   "y": 2,
+   "type": "weed",
+   "hp": 2
+  },
+  {
+   "x": 6,
+   "y": 5,
+   "type": "weed",
+   "hp": 2
+  },
+  {
+   "x": 2,
+   "y": 2,
+   "type": "crate",
+   "hp": 3
+  },
+  {
+   "x": 5,
+   "y": 2,
+   "type": "crate",
+   "hp": 3
+  },
+  {
+   "x": 4,
+   "y": 3,
+   "type": "crate",
+   "hp": 3
+  }
+ ],
+ "goals": [
+  {
+   "type": "cabbage",
+   "count": 17
+  },
+  {
+   "type": "cucumber",
+   "count": 8
+  },
+  {
+   "type": "weed",
+   "count": 4
+  }
+ ],
+ "star_thresholds": [
+  1200,
+  2500,
+  4000
+ ]
+}

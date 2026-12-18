@@ -1,0 +1,38 @@
+{
+ "level": 4,
+ "tile_set": "vegetables",
+ "moves": 26,
+ "obstacles": [
+  {
+   "x": 3,
+   "y": 3,
+   "type": "weed",
+   "hp": 2
+  },
+  {
+   "x": 4,
+   "y": 4,
+   "type": "weed",
+   "hp": 2
+  }
+ ],
+ "goals": [
+  {
+   "type": "beet",
+   "count": 12
+  },
+  {
+   "type": "tomato",
+   "count": 8
+  },
+  {
+   "type": "weed",
+   "count": 2
+  }
+ ],
+ "star_thresholds": [
+  1200,
+  2500,
+  4000
+ ]
+}

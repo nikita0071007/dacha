@@ -1,0 +1,38 @@
+{
+ "level": 3,
+ "tile_set": "vegetables",
+ "moves": 27,
+ "obstacles": [
+  {
+   "x": 3,
+   "y": 3,
+   "type": "weed",
+   "hp": 2
+  },
+  {
+   "x": 4,
+   "y": 4,
+   "type": "weed",
+   "hp": 2
+  }
+ ],
+ "goals": [
+  {
+   "type": "cabbage",
+   "count": 11
+  },
+  {
+   "type": "cucumber",
+   "count": 8
+  },
+  {
+   "type": "weed",
+   "count": 2
+  }
+ ],
+ "star_thresholds": [
+  1200,
+  2500,
+  4000
+ ]
+}

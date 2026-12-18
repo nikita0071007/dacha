@@ -1,0 +1,50 @@
+{
+ "level": 13,
+ "tile_set": "vegetables",
+ "moves": 27,
+ "obstacles": [
+  {
+   "x": 0,
+   "y": 4,
+   "type": "weed",
+   "hp": 2
+  },
+  {
+   "x": 2,
+   "y": 3,
+   "type": "weed",
+   "hp": 2
+  },
+  {
+   "x": 1,
+   "y": 1,
+   "type": "weed",
+   "hp": 2
+  },
+  {
+   "x": 7,
+   "y": 1,
+   "type": "crate",
+   "hp": 3
+  }
+ ],
+ "goals": [
+  {
+   "type": "carrot",
+   "count": 13
+  },
+  {
+   "type": "cabbage",
+   "count": 9
+  },
+  {
+   "type": "weed",
+   "count": 3
+  }
+ ],
+ "star_thresholds": [
+  1200,
+  2500,
+  4000
+ ]
+}

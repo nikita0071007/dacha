@@ -1,0 +1,86 @@
+{
+ "level": 23,
+ "tile_set": "vegetables",
+ "moves": 22,
+ "obstacles": [
+  {
+   "x": 2,
+   "y": 1,
+   "type": "weed",
+   "hp": 2
+  },
+  {
+   "x": 1,
+   "y": 1,
+   "type": "weed",
+   "hp": 2
+  },
+  {
+   "x": 3,
+   "y": 5,
+   "type": "weed",
+   "hp": 2
+  },
+  {
+   "x": 2,
+   "y": 4,
+   "type": "weed",
+   "hp": 2
+  },
+  {
+   "x": 4,
+   "y": 1,
+   "type": "weed",
+   "hp": 2
+  },
+  {
+   "x": 4,
+   "y": 2,
+   "type": "weed",
+   "hp": 2
+  },
+  {
+   "x": 0,
+   "y": 1,
+   "type": "crate",
+   "hp": 3
+  },
+  {
+   "x": 7,
+   "y": 1,
+   "type": "crate",
+   "hp": 3
+  },
+  {
+   "x": 6,
+   "y": 4,
+   "type": "crate",
+   "hp": 3
+  },
+  {
+   "x": 0,
+   "y": 3,
+   "type": "crate",
+   "hp": 3
+  }
+ ],
+ "goals": [
+  {
+   "type": "cucumber",
+   "count": 18
+  },
+  {
+   "type": "tomato",
+   "count": 12
+  },
+  {
+   "type": "weed",
+   "count": 6
+  }
+ ],
+ "star_thresholds": [
+  1200,
+  2500,
+  4000
+ ]
+}

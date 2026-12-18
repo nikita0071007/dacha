@@ -1,0 +1,17 @@
+{
+ "level": 1,
+ "tile_set": "vegetables",
+ "moves": 29,
+ "obstacles": [],
+ "goals": [
+  {
+   "type": "tomato",
+   "count": 12
+  }
+ ],
+ "star_thresholds": [
+  1200,
+  2500,
+  4000
+ ]
+}

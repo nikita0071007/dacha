@@ -1,0 +1,48 @@
+{
+ "level": 18,
+ "tile_set": "vegetables",
+ "moves": 24,
+ "obstacles": [
+  {
+   "x": 4,
+   "y": 2,
+   "type": "weed",
+   "hp": 2
+  },
+  {
+   "x": 0,
+   "y": 4,
+   "type": "weed",
+   "hp": 2
+  },
+  {
+   "x": 1,
+   "y": 3,
+   "type": "crate",
+   "hp": 3
+  }
+ ],
+ "goals": [
+  {
+   "type": "tomato",
+   "count": 16
+  },
+  {
+   "type": "pepper",
+   "count": 10
+  },
+  {
+   "type": "weed",
+   "count": 2
+  },
+  {
+   "type": "crate",
+   "count": 1
+  }
+ ],
+ "star_thresholds": [
+  1200,
+  2500,
+  4000
+ ]
+}

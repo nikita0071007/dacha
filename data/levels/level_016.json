@@ -1,0 +1,62 @@
+{
+ "level": 16,
+ "tile_set": "vegetables",
+ "moves": 25,
+ "obstacles": [
+  {
+   "x": 7,
+   "y": 2,
+   "type": "weed",
+   "hp": 2
+  },
+  {
+   "x": 1,
+   "y": 4,
+   "type": "weed",
+   "hp": 2
+  },
+  {
+   "x": 3,
+   "y": 4,
+   "type": "weed",
+   "hp": 2
+  },
+  {
+   "x": 5,
+   "y": 1,
+   "type": "weed",
+   "hp": 2
+  },
+  {
+   "x": 1,
+   "y": 5,
+   "type": "crate",
+   "hp": 3
+  },
+  {
+   "x": 0,
+   "y": 3,
+   "type": "crate",
+   "hp": 3
+  }
+ ],
+ "goals": [
+  {
+   "type": "carrot",
+   "count": 15
+  },
+  {
+   "type": "beet",
+   "count": 10
+  },
+  {
+   "type": "weed",
+   "count": 4
+  }
+ ],
+ "star_thresholds": [
+  1200,
+  2500,
+  4000
+ ]
+}

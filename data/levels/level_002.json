@@ -1,0 +1,21 @@
+{
+ "level": 2,
+ "tile_set": "vegetables",
+ "moves": 28,
+ "obstacles": [],
+ "goals": [
+  {
+   "type": "carrot",
+   "count": 10
+  },
+  {
+   "type": "cucumber",
+   "count": 10
+  }
+ ],
+ "star_thresholds": [
+  1200,
+  2500,
+  4000
+ ]
+}

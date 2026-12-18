@@ -1,0 +1,44 @@
+{
+ "level": 25,
+ "tile_set": "vegetables",
+ "moves": 26,
+ "obstacles": [
+  {
+   "x": 5,
+   "y": 2,
+   "type": "weed",
+   "hp": 2
+  },
+  {
+   "x": 7,
+   "y": 1,
+   "type": "weed",
+   "hp": 2
+  },
+  {
+   "x": 7,
+   "y": 2,
+   "type": "weed",
+   "hp": 2
+  }
+ ],
+ "goals": [
+  {
+   "type": "carrot",
+   "count": 19
+  },
+  {
+   "type": "cucumber",
+   "count": 13
+  },
+  {
+   "type": "weed",
+   "count": 3
+  }
+ ],
+ "star_thresholds": [
+  1200,
+  2500,
+  4000
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "level": 14,
+ "tile_set": "vegetables",
+ "moves": 26,
+ "obstacles": [
+  {
+   "x": 1,
+   "y": 2,
+   "type": "weed",
+   "hp": 2
+  },
+  {
+   "x": 1,
+   "y": 4,
+   "type": "weed",
+   "hp": 2
+  },
+  {
+   "x": 5,
+   "y": 4,
+   "type": "weed",
+   "hp": 2
+  },
+  {
+   "x": 4,
+   "y": 5,
+   "type": "crate",
+   "hp": 3
+  },
+  {
+   "x": 3,
+   "y": 3,
+   "type": "crate",
+   "hp": 3
+  }
+ ],
+ "goals": [
+  {
+   "type": "pepper",
+   "count": 14
+  },
+  {
+   "type": "cabbage",
+   "count": 9
+  },
+  {
+   "type": "weed",
+   "count": 3
+  }
+ ],
+ "star_thresholds": [
+  1200,
+  2500,
+  4000
+ ]
+}
